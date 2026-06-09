@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Configurações de SEO -->
+  <title>Origem Planejados — Ambientes planejados para viver bem</title>
+  <meta name="description" content="Projetos sob medida com design elegante, acabamento premium e soluções inteligentes pensadas para transformar o seu espaço com conforto e sofisticação.">
+  <meta name="keywords" content="moveis planejados, marcenaria premium, cozinha planejada, dormitorio sob medida, design de interiores, moveis sob medida brasil">
+  <meta name="author" content="Origem Planejados">
+  
+  <!-- Tags Open Graph para Redes Sociais -->
+  <meta property="og:title" content="Origem Planejados — Ambientes planejados para viver bem">
+  <meta property="og:description" content="Marcenaria premium sob medida para transformar seu lar ou espaço comercial com sofisticação e harmonia.">
+  <meta property="og:image" content="assets/herobg.png">
+  <meta property="og:type" content="website">
+
+  <!-- Folha de Estilos com Cache Busting -->
+  <link rel="stylesheet" href="styles.css?v=2.3">
+  
+  <!-- Lottie Player Script -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+
+  <!-- Header & Barra de Navegação -->
+  <header>
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#" class="logo" id="header-logo-link">
+        <img src="assets/LOGONOVO.webp" alt="Origem Planejados Logo">
+      </a>
+
+      <!-- Botão do Menu Hambúrguer para Mobile -->
+      <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Abrir Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+      </button>
+
+      <!-- Links de Navegação -->
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#" class="nav-link">Início</a></li>
+          <li><a href="#recentes" class="nav-link">Ambientes</a></li>
+          <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+          <li><a href="#footer" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botões de Ícones -->
+      <div class="header-icons">
+        <button class="icon-btn" id="search-btn" aria-label="Pesquisar">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+        <button class="icon-btn" id="cart-btn" aria-label="Carrinho">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        </button>
+        <button class="icon-btn" id="profile-btn" aria-label="Minha Conta">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Seção Hero (Fundo de Tela Inteira com Conteúdo Sobreposto) -->
+  <section class="hero">
+    <!-- Conteúdo sobreposto na parede (parte superior) da imagem de fundo -->
+    <div class="hero-content-overlay reveal">
+      <div class="hero-subtitle-top text-uppercase">Design, Conforto e Personalidade</div>
+      <h1 class="text-uppercase">Móveis Planejados para Ambientes Únicos</h1>
+      <div class="hero-cta">
+        <a href="#footer" class="btn-pill">Solicitar orçamento</a>
+      </div>
+    </div>
+
+    <!-- Wrapper da Imagem e Hotspots de Preço -->
+    <div class="hero-image-wrapper reveal">
+      <img src="assets/herobg.png" alt="Sala planejada premium com marcenaria sob medida e sofá claro">
+      
+      <!-- Hotspot 1: Gaveteiro Lateral Esquerda -->
+      <div class="hotspot hotspot-left-chest" tabindex="0">
+        <div class="hotspot-tag">R$ 1.250</div>
+        <div class="hotspot-line"></div>
+        <div class="hotspot-dot"></div>
+        <div class="hotspot-tooltip">
+          <div class="tooltip-title">Gaveteiro Lateral Madeira</div>
+          <div class="tooltip-desc">Cofre de gavetas flutuantes com acabamento folheado a nogueira natural.</div>
+          <div class="tooltip-price">R$ 1.250</div>
+        </div>
+      </div>
+
+      <!-- Hotspot 2: Sofá Central -->
+      <div class="hotspot hotspot-sofa" tabindex="0">
+        <div class="hotspot-tag">R$ 4.890</div>
+        <div class="hotspot-line"></div>
+        <div class="hotspot-dot"></div>
+        <div class="hotspot-tooltip">
+          <div class="tooltip-title">Sofá Linho Soft</div>
+          <div class="tooltip-desc">Módulo estofado premium revestido em linho natural off-white.</div>
+          <div class="tooltip-price">R$ 4.890</div>
+        </div>
+      </div>
+
+      <!-- Hotspot 3: Mesa de Centro -->
+      <div class="hotspot hotspot-coffee-table" tabindex="0">
+        <div class="hotspot-tag">R$ 980</div>
+        <div class="hotspot-line"></div>
+        <div class="hotspot-dot"></div>
+        <div class="hotspot-tooltip">
+          <div class="tooltip-title">Mesa de Centro Quadra</div>
+          <div class="tooltip-desc">Mesa retangular amadeirada com base reforçada de encaixe preciso.</div>
+          <div class="tooltip-price">R$ 980</div>
+        </div>
+      </div>
+
+      <!-- Hotspot 4: Poltrona Direita -->
+      <div class="hotspot hotspot-armchair" tabindex="0">
+        <div class="hotspot-tag">R$ 1.890</div>
+        <div class="hotspot-line"></div>
+        <div class="hotspot-dot"></div>
+        <div class="hotspot-tooltip">
+          <div class="tooltip-title">Poltrona Retro Couro</div>
+          <div class="tooltip-desc">Estrutura curva em madeira nobre e assento confortável em couro legítimo.</div>
+          <div class="tooltip-price">R$ 1.890</div>
+        </div>
+      </div>
+
+      <!-- Hotspot 5: Aparador Alto Trás -->
+      <div class="hotspot hotspot-tall-cabinet" tabindex="0">
+        <div class="hotspot-tag">R$ 2.400</div>
+        <div class="hotspot-line"></div>
+        <div class="hotspot-dot"></div>
+        <div class="hotspot-tooltip">
+          <div class="tooltip-title">Aparador Alto Planejado</div>
+          <div class="tooltip-desc">Armário vertical sob medida com nichos e portas discretas.</div>
+          <div class="tooltip-price">R$ 2.400</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Ambientes Recentes (Carrossel) -->
+  <section class="section-padding" id="recentes" style="background-color: var(--bg-white);">
+    <div class="container reveal">
+      <!-- Cabeçalho Centralizado -->
+      <div class="section-header centered">
+        <div class="section-header-left">
+          <p class="text-uppercase" style="color: var(--wood-caramel); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 5px;">Portfólio Recente</p>
+          <h2 class="text-uppercase">Ambientes Recentes</h2>
+          <p>Inspire-se com alguns dos últimos projetos sob medida desenvolvidos e instalados pela nossa equipe.</p>
+        </div>
+      </div>
+
+      <!-- Carrossel Wrapper -->
+      <div class="carousel-wrapper">
+        <div class="carousel-track" id="carousel-track">
+          
+          <!-- Slide 1 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/new-arrival-mesa-lateral-redonda.png" alt="Home Office Planejado">
+                <span class="product-badge">NOVO</span>
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Home Office Planejado</h3>
+                  <div class="product-price">Sob Orçamento</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.9 <span class="product-reviews">| 42 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/new-arrival-home-office-planejado.png" alt="Poltrona Retro Couro">
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Poltrona Retro Couro</h3>
+                  <div class="product-price">R$ 1.890</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.8 <span class="product-reviews">| 31 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/new-arrival-poltrona-classica-marrom.png" alt="Mesa Lateral Origem">
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Mesa Lateral Origem</h3>
+                  <div class="product-price">R$ 650</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.7 <span class="product-reviews">| 18 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/produto-cama-dormitorio-premium.png?v=1.1" alt="Dormitório Planejado">
+                <span class="product-badge">CONJUNTO</span>
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Dormitório Planejado</h3>
+                  <div class="product-price">Sob Orçamento</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.9 <span class="product-reviews">| 110 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/produto-buffet-aparador-premium.png?v=1.1" alt="Buffet Ripado Caramelo">
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Buffet Ripado Caramelo</h3>
+                  <div class="product-price">R$ 2.600</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.9 <span class="product-reviews">| 51 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="carousel-slide">
+            <div class="product-card">
+              <div class="product-image-container">
+                <img src="assets/produto-sofa-principal-claro.png?v=1.1" alt="Sofá Principal Off-White">
+                <span class="product-badge">PREMIUM</span>
+                <button class="add-to-cart-quick" aria-label="Ver detalhes">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+              </div>
+              <div class="product-info">
+                <div class="product-title-row">
+                  <h3>Sofá Principal Off-White</h3>
+                  <div class="product-price">R$ 4.890</div>
+                </div>
+                <div class="product-rating-row">
+                  <div class="product-rating">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.8 <span class="product-reviews">| 95 Avaliações</span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Setas de navegação centralizadas na base -->
+      <div class="carousel-navigation-bottom">
+        <button class="nav-arrow" id="carousel-prev" aria-label="Anterior">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="nav-arrow" id="carousel-next" aria-label="Próximo">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção do Catálogo Geral -->
+  <section class="section-padding" id="catalogo">
+    <div class="container reveal">
+      <div class="all-products-header-row">
+        <div class="section-header-left">
+          <p class="text-uppercase" style="color: var(--wood-caramel); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 5px;">Galeria de Projetos</p>
+          <h2 class="text-uppercase" style="margin-bottom: 0;">Ambientes em Destaque</h2>
+        </div>
+        
+        <!-- Filtros por Categoria -->
+        <div class="filter-chips-wrapper">
+          <button class="filter-chip active" data-category="todos">Todos</button>
+          <button class="filter-chip" data-category="sala">Sala de Estar</button>
+          <button class="filter-chip" data-category="jantar">Sala de Jantar</button>
+          <button class="filter-chip" data-category="quarto">Quarto</button>
+          <button class="filter-chip" data-category="office">Home Office</button>
+        </div>
+      </div>
+
+      <!-- Grid de Cards -->
+      <div class="products-grid" id="products-grid">
+        
+        <!-- Card 1: Sofá Claro (Sala) -->
+        <div class="product-card reveal" data-category="sala">
+          <div class="product-image-container">
+            <img src="assets/produto-sofa-principal-claro.png?v=1.1" alt="Sofá Minimalista Claro">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Sofá Principal Off-White</h3>
+              <div class="product-price">R$ 4.890</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.8 <span class="product-reviews">| 95 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Cama Quarto (Quarto) -->
+        <div class="product-card reveal" data-category="quarto">
+          <div class="product-image-container">
+            <img src="assets/produto-cama-dormitorio-premium.png?v=1.1" alt="Dormitório Planejado Premium">
+            <span class="product-badge">CONJUNTO</span>
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Dormitório Planejado</h3>
+              <div class="product-price">Sob Orçamento</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.9 <span class="product-reviews">| 110 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Cadeira de Jantar (Jantar) -->
+        <div class="product-card reveal" data-category="jantar">
+          <div class="product-image-container">
+            <img src="assets/produto-cadeira-jantar-madeira.png?v=1.1" alt="Cadeira de Jantar de Madeira">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Cadeira de Jantar Elo</h3>
+              <div class="product-price">R$ 480</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.7 <span class="product-reviews">| 64 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Mesa de Centro (Sala) -->
+        <div class="product-card reveal" data-category="sala">
+          <div class="product-image-container">
+            <img src="assets/produto-mesa-centro-madeira.png?v=1.1" alt="Mesa de centro amadeirada">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Mesa de Centro Slim</h3>
+              <div class="product-price">R$ 980</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.8 <span class="product-reviews">| 43 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Aparador Portas (Office) -->
+        <div class="product-card reveal" data-category="office">
+          <div class="product-image-container">
+            <img src="assets/produto-aparador-lateral-madeira.png?v=1.1" alt="Aparador lateral amadeirado">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Aparador Lateral Linear</h3>
+              <div class="product-price">R$ 1.550</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.8 <span class="product-reviews">| 59 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Cadeira Balanço (Sala) -->
+        <div class="product-card reveal" data-category="sala">
+          <div class="product-image-container">
+            <img src="assets/produto-cadeira-balanco-madeira.png?v=1.1" alt="Cadeira de balanço amadeirada">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Cadeira de Balanço Nina</h3>
+              <div class="product-price">R$ 1.390</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.9 <span class="product-reviews">| 29 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7: Estante Livreiro (Office) -->
+        <div class="product-card reveal" data-category="office">
+          <div class="product-image-container">
+            <img src="assets/produto-estante-livreiro-madeira.png?v=1.1" alt="Estante livreiro com nichos">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Estante Livreiro Fluid</h3>
+              <div class="product-price">R$ 2.150</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.8 <span class="product-reviews">| 38 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8: Buffet Ripado (Sala) -->
+        <div class="product-card reveal" data-category="sala">
+          <div class="product-image-container">
+            <img src="assets/produto-buffet-aparador-premium.png?v=1.1" alt="Buffet ripado de alto padrão">
+            <button class="add-to-cart-quick" aria-label="Ver mais">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row">
+              <h3>Buffet Ripado Caramelo</h3>
+              <div class="product-price">R$ 2.600</div>
+            </div>
+            <div class="product-rating-row">
+              <div class="product-rating">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>4.9 <span class="product-reviews">| 51 Avaliações</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="see-all-container">
+        <button class="btn-pill" id="see-all-btn">Ver Todos os Projetos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Institucional (Estilo e Conforto) -->
+  <section class="section-padding style-comfort" id="sobre">
+    <div class="container split-layout">
+      <!-- Lado Esquerdo -->
+      <div class="split-content reveal">
+        <p class="text-uppercase" style="color: var(--wood-caramel); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 15px;">A Essência Origem</p>
+        <h2 class="text-uppercase">Design que une beleza, conforto e funcionalidade</h2>
+        <p>Criamos ambientes planejados que valorizam cada detalhe do seu espaço, combinando estética contemporânea, materiais de qualidade e soluções inteligentes para o dia a dia. Nossos móveis sob medida são fabricados com o máximo rigor, garantindo durabilidade extrema e ajuste milimétrico.</p>
+        
+        <!-- Números -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number" data-target="1200" data-suffix="+">0+</div>
+            <div class="stat-label">Projetos residenciais e comerciais entregues no Brasil.</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="98" data-suffix="%">0%</div>
+            <div class="stat-label">Índice de satisfação de nossos clientes com o pós-venda.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="split-image reveal">
+        <img src="assets/banner-style-meets-comfort.png?v=1.1" alt="Ambiente planejado de sala de estar premium com marcenaria personalizada">
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Combinações Sugeridas -->
+  <section class="section-padding curated-combos">
+    <div class="container">
+      <div class="combos-layout">
+        
+        <!-- Card da Esquerda (Slider de Decoração) -->
+        <div class="combo-left-card reveal" id="decor-slider-card">
+          <!-- Slide Track -->
+          <div class="combo-track" id="combo-track">
+            <!-- Slide 1 -->
+            <div class="combo-slide" data-name="Pendente Madeira" data-category="Luminária" data-price="R$ 650">
+              <img src="assets/combo-lamp.png" alt="Pendente Madeira">
+            </div>
+            <!-- Slide 2 -->
+            <div class="combo-slide" data-name="Vaso Rústico Plaster" data-category="Acessórios" data-price="R$ 320">
+              <img src="assets/combo-vase.png" alt="Vaso Rústico Plaster">
+            </div>
+            <!-- Slide 3 -->
+            <div class="combo-slide" data-name="Poltrona Estocolmo" data-category="Mobiliário" data-price="R$ 1.950">
+              <img src="assets/combo-chair.png" alt="Poltrona Estocolmo">
+            </div>
+          </div>
+          
+          <!-- Controles / Overlay (Posicionados por cima) -->
+          <div class="combo-overlay-container">
+            <div class="combo-pagination">
+              <span id="combo-prev" style="cursor: pointer; opacity: 0.7; font-weight: bold; font-size: 1.1rem;">&lt;</span>
+              <span id="combo-page-indicator">01 / 03</span>
+              <span id="combo-next" style="cursor: pointer; opacity: 0.7; font-weight: bold; font-size: 1.1rem;">&gt;</span>
+            </div>
+            
+            <div class="combo-left-actions">
+              <div>
+                <p id="combo-item-category" style="font-size: 0.75rem; color: rgba(255, 255, 255, 0.85); font-weight: 500; text-transform: uppercase; margin-bottom: 3px;">Luminária</p>
+                <h4 id="combo-item-name" style="font-family: var(--font-title); font-size: 1.1rem; font-weight: 700; text-transform: uppercase;">Pendente Madeira</h4>
+              </div>
+              <span id="combo-item-price" style="font-weight: 700; font-size: 1.1rem;">R$ 650</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card da Direita (Sala Completa) -->
+        <div class="combo-right-card reveal">
+          <div class="combo-header">
+            <div class="combo-badge text-uppercase">Ambientes Completos</div>
+            <h2 class="text-uppercase">Planeje seu ambiente completo</h2>
+            <p>Soluções sob medida para transformar sua casa com elegância, harmonia estética e máxima praticidade de espaço.</p>
+            <a href="#footer" class="btn-pill">Falar com especialista</a>
+          </div>
+          
+          <div class="combo-showcase-image">
+            <img src="assets/banner-curated-combos-sala.png?v=1.1" alt="Sala de estar completa planejada pela Origem Planejados com marcenaria em destaque">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé (Footer) -->
+  <footer id="footer">
+    <div class="container footer-grid reveal">
+      
+      <!-- Logo e Descrição da Marca -->
+      <div class="footer-col footer-col-logo">
+        <img src="assets/LOGONOVO.webp" alt="Origem Planejados">
+        <p style="margin-top: 10px;">Ambientes pensados para valorizar a rotina das pessoas, aliando acabamento premium a um design de alto padrão brasileiro.</p>
+      </div>
+
+      <!-- Links Rápidos -->
+      <div class="footer-col">
+        <h4>Acesso Rápido</h4>
+        <ul class="footer-links">
+          <li><a href="#">Início</a></li>
+          <li><a href="#recentes">Ambientes Recentes</a></li>
+          <li><a href="#catalogo">Catálogo de Produtos</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#footer">Orçamento</a></li>
+        </ul>
+      </div>
+
+      <!-- Informações de Contato -->
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <div class="footer-contact">
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>(11) 99999-9999</span>
+          </p>
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>contato@origemplanejados.com.br</span>
+          </p>
+          <p>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Showroom: Av. das Nações, 1500 - São Paulo, SP</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Formulário de Novidades -->
+      <div class="footer-col">
+        <h4>Novidades</h4>
+        <p>Receba tendências de decoração, lançamentos de marcenaria e dicas exclusivas.</p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('E-mail cadastrado com sucesso!'); this.reset();">
+          <input type="email" placeholder="Seu melhor e-mail" required aria-label="Digite seu e-mail">
+          <button type="submit" class="newsletter-submit" aria-label="Cadastrar">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Direitos Autorais e Redes Sociais -->
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Origem Planejados. Todos os direitos reservados.</div>
+      <div class="social-icons">
+        <a href="#" class="social-icon" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Pinterest">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.69 19.3c-.08-.73-.15-1.85.03-2.65l1.64-7c-.12-.24-.31-.66-.31-1.22 0-1.72 1-3 2.24-3 1.05 0 1.56.79 1.56 1.74 0 1.06-.67 2.65-1.02 4.12-.29 1.23.62 2.23 1.83 2.23 2.2 0 3.89-2.32 3.89-5.67 0-2.96-2.12-5.03-5.16-5.03-3.52 0-5.59 2.64-5.59 5.37 0 1.06.41 2.2 1 2.92.1.13.12.24.09.37l-.37 1.53c-.06.26-.2.32-.47.2-1.78-.83-2.89-3.44-2.89-5.54 0-4.5 3.27-8.64 9.43-8.64 4.95 0 8.8 3.53 8.8 8.24 0 4.92-3.1 8.88-7.4 8.88-1.45 0-2.81-.75-3.27-1.64l-.9 3.4c-.32 1.25-1.2 2.82-1.8 3.8a10 10 0 1 0 12.6-11.83z"></path></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalhes dos Hotspots no Mobile -->
+  <div class="hotspot-modal" id="hotspot-modal">
+    <div class="hotspot-modal-overlay" id="hotspot-modal-overlay"></div>
+    <div class="hotspot-modal-content">
+      <button class="hotspot-modal-close" id="hotspot-modal-close" aria-label="Fechar">&times;</button>
+      <div class="hotspot-modal-body">
+        <h4 id="modal-title">Título do Produto</h4>
+        <p id="modal-desc">Descrição do produto.</p>
+        <span id="modal-price">R$ 0,00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts Interativos -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      // 1. Menu Hambúrguer para Dispositivos Móveis
+      const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      
+      mobileMenuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        if (navMenu.classList.contains('active')) {
+          mobileMenuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+        } else {
+          mobileMenuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>`;
+        }
+      });
+      
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('active');
+          mobileMenuToggle.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>`;
+        });
+      });
+
+      // 2. Hotspots Interativos (Cliques nas Tags abrem balões ou modal no mobile)
+      const hotspots = document.querySelectorAll('.hotspot');
+      const hotspotModal = document.getElementById('hotspot-modal');
+      const hotspotModalOverlay = document.getElementById('hotspot-modal-overlay');
+      const hotspotModalClose = document.getElementById('hotspot-modal-close');
+      const modalTitle = document.getElementById('modal-title');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalPrice = document.getElementById('modal-price');
+      
+      hotspots.forEach(hotspot => {
+        hotspot.addEventListener('click', (e) => {
+          e.stopPropagation();
+          
+          if (window.innerWidth <= 768) {
+            // No mobile abre o pop-up modal
+            const tooltipTitle = hotspot.querySelector('.tooltip-title').textContent;
+            const tooltipDesc = hotspot.querySelector('.tooltip-desc').textContent;
+            const tooltipPrice = hotspot.querySelector('.tooltip-price').textContent;
+
+            modalTitle.textContent = tooltipTitle;
+            modalDesc.textContent = tooltipDesc;
+            modalPrice.textContent = tooltipPrice;
+
+            hotspotModal.classList.add('active');
+          } else {
+            // No desktop abre o balão clássico absoluto
+            const isActive = hotspot.classList.contains('active');
+            hotspots.forEach(h => h.classList.remove('active'));
+            if (!isActive) {
+              hotspot.classList.add('active');
+            }
+          }
+        });
+      });
+      
+      document.addEventListener('click', () => {
+        hotspots.forEach(h => h.classList.remove('active'));
+      });
+
+      if (hotspotModalClose) {
+        hotspotModalClose.addEventListener('click', () => {
+          hotspotModal.classList.remove('active');
+        });
+      }
+      if (hotspotModalOverlay) {
+        hotspotModalOverlay.addEventListener('click', () => {
+          hotspotModal.classList.remove('active');
+        });
+      }
+
+      // 3. Controle do Carrossel de Lançamentos
+      const track = document.getElementById('carousel-track');
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      
+      let scrollIndex = 0;
+      
+      const getSlidesPerView = () => {
+        if (window.innerWidth <= 600) return 1;
+        if (window.innerWidth <= 992) return 2;
+        return 3;
+      };
+
+      const updateCarousel = () => {
+        const slides = document.querySelectorAll('.carousel-slide');
+        const maxIndex = Math.max(0, slides.length - getSlidesPerView());
+        
+        if (scrollIndex > maxIndex) scrollIndex = maxIndex;
+        if (scrollIndex < 0) scrollIndex = 0;
+        
+        const slideWidth = slides[0].getBoundingClientRect().width;
+        const gap = 30;
+        const amountToMove = scrollIndex * (slideWidth + gap);
+        
+        track.style.transform = `translateX(-${amountToMove}px)`;
+        
+        prevBtn.style.opacity = scrollIndex === 0 ? '0.4' : '1';
+        prevBtn.style.pointerEvents = scrollIndex === 0 ? 'none' : 'auto';
+        
+        nextBtn.style.opacity = scrollIndex === maxIndex ? '0.4' : '1';
+        nextBtn.style.pointerEvents = scrollIndex === maxIndex ? 'none' : 'auto';
+      };
+
+      nextBtn.addEventListener('click', () => {
+        scrollIndex++;
+        updateCarousel();
+      });
+
+      prevBtn.addEventListener('click', () => {
+        scrollIndex--;
+        updateCarousel();
+      });
+
+      window.addEventListener('resize', updateCarousel);
+      updateCarousel();
+
+      // 4. Filtro de Categorias no Catálogo
+      const filterButtons = document.querySelectorAll('.filter-chip');
+      const productCards = document.querySelectorAll('.products-grid .product-card');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+
+          const filterCategory = button.getAttribute('data-category');
+
+          productCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            if (filterCategory === 'todos' || cardCategory === filterCategory) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      const seeAllBtn = document.getElementById('see-all-btn');
+      if (seeAllBtn) {
+        seeAllBtn.addEventListener('click', () => {
+          const allChip = document.querySelector('.filter-chip[data-category="todos"]');
+          if (allChip) allChip.click();
+          document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      // 5. Controle do Slider de Decoração (Esquerda)
+      const comboTrack = document.getElementById('combo-track');
+      const comboPrevBtn = document.getElementById('combo-prev');
+      const comboNextBtn = document.getElementById('combo-next');
+      const comboPageIndicator = document.getElementById('combo-page-indicator');
+      const comboCategory = document.getElementById('combo-item-category');
+      const comboName = document.getElementById('combo-item-name');
+      const comboPrice = document.getElementById('combo-item-price');
+      const comboSlides = document.querySelectorAll('.combo-slide');
+      
+      let comboIndex = 0;
+      
+      const updateComboSlider = () => {
+        if (!comboSlides.length || !comboTrack) return;
+        const slideWidth = comboSlides[0].getBoundingClientRect().width;
+        comboTrack.style.transform = `translateX(-${comboIndex * slideWidth}px)`;
+        
+        // Atualiza textos baseados nos atributos de dados do slide atual
+        const currentSlide = comboSlides[comboIndex];
+        const indexStr = String(comboIndex + 1).padStart(2, '0');
+        const totalStr = String(comboSlides.length).padStart(2, '0');
+        
+        if (comboPageIndicator) comboPageIndicator.textContent = `${indexStr} / ${totalStr}`;
+        if (comboCategory) comboCategory.textContent = currentSlide.getAttribute('data-category');
+        if (comboName) comboName.textContent = currentSlide.getAttribute('data-name');
+        if (comboPrice) comboPrice.textContent = currentSlide.getAttribute('data-price');
+      };
+      
+      if (comboNextBtn) {
+        comboNextBtn.addEventListener('click', () => {
+          comboIndex = (comboIndex + 1) % comboSlides.length;
+          updateComboSlider();
+        });
+      }
+      
+      if (comboPrevBtn) {
+        comboPrevBtn.addEventListener('click', () => {
+          comboIndex = (comboIndex - 1 + comboSlides.length) % comboSlides.length;
+          updateComboSlider();
+        });
+      }
+      
+      window.addEventListener('resize', updateComboSlider);
+      updateComboSlider();
+
+      // 6. Animação de Contagem dos Números (Stats)
+      const stats = document.querySelectorAll('.stat-number');
+      
+      const countUp = (element) => {
+        const target = parseInt(element.getAttribute('data-target'), 10);
+        const suffix = element.getAttribute('data-suffix') || '';
+        const duration = 2000; // 2 segundos
+        const startTime = performance.now();
+        
+        const updateCount = (currentTime) => {
+          const elapsedTime = currentTime - startTime;
+          const progress = Math.min(elapsedTime / duration, 1);
+          
+          // Função de Easing (easeOutQuad)
+          const easeProgress = progress * (2 - progress);
+          const currentValue = Math.floor(easeProgress * target);
+          
+          if (target >= 1000) {
+            element.textContent = currentValue.toLocaleString('pt-BR') + suffix;
+          } else {
+            element.textContent = currentValue + suffix;
+          }
+          
+          if (progress < 1) {
+            requestAnimationFrame(updateCount);
+          } else {
+            if (target >= 1000) {
+              element.textContent = target.toLocaleString('pt-BR') + suffix;
+            } else {
+              element.textContent = target + suffix;
+            }
+          }
+        };
+        
+        requestAnimationFrame(updateCount);
+      };
+      
+      const statsObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            countUp(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      
+      stats.forEach(stat => statsObserver.observe(stat));
+
+      // 7. Efeito Scroll Reveal Observer (Animação de Entrada Suave dos Blocos)
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        revealObserver.observe(el);
+      });
+
+    });
+  </script>
+
+  <!-- Botão Flutuante do WhatsApp (Lottie Animation) -->
+  <a href="https://wa.me/5511999999999" class="whatsapp-float" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener">
+    <lottie-player
+      src="assets/whatsapp.json"
+      background="transparent"
+      speed="1"
+      style="width: 80px; height: 80px;"
+      loop
+      autoplay
+    ></lottie-player>
+  </a>
+</body>
+</html>
